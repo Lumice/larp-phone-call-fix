@@ -31,7 +31,7 @@ git am phone-call-audio-fix.patch
 
 ## Tested
 
-- In game: the caller's voice is heard on phone calls.
+- In game: the caller's voice is heard on phone calls, and TV audio plays.
 - All 8 DSP unit tests pass.
 - Tested on Linux (Proton). The change is plain audio code and should work the same on Windows, but nobody has
   tried it there yet.
